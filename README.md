@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-watermark-attest-mcp.html)
 
 # Meok Watermark Attest MCP
 
@@ -9,7 +8,6 @@
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/meok_watermark_attest_mcp/)
 [![PyPI](https://img.shields.io/pypi/v/meok-watermark-attest-mcp)](https://pypi.org/project/meok-watermark-attest-mcp/) [![Python](https://img.shields.io/pypi/pyversions/meok-watermark-attest-mcp)](https://pypi.org/project/meok-watermark-attest-mcp/)
-
 
 **EU AI Act Article 50 watermarking + transparency MCP. Built for the 2 November 2026 cliff.**
 
@@ -79,8 +77,6 @@ Need custom development, SLA guarantees, or white-label deployment?
 - **Pro:** £79/mo — Full MCP suite + EU AI Act tracking
 - **Enterprise:** £499/mo — Custom dev + SLA + Dedicated support
 
-[View Pricing →](https://councilof.ai/payg) | [Contact Sales →](mailto:sales@meok.ai)
-
 ## 🤝 Part of the MEOK Ecosystem
 
 This server is part of the **[MEOK AI Labs](https://meok.ai)** ecosystem — 26 PyPI packages · ~16,300 monthly installs.
@@ -134,8 +130,6 @@ Free tier: 10 calls/day per MCP. Pro tier (£79/mo): unlimited + cryptographical
 > Verify any signed report at <https://meok.ai/verify>.
 
 <!-- BUY-LADDER:END -->
-
-
 
 ## Configuration
 
